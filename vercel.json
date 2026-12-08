@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/((?!certificate-of-omp-insurance\\.pdf|favicon\\.ico).*)",
+      "destination": "/certificate-of-omp-insurance.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/((?!favicon\\.ico).*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Certificate of OMP Insurance.pdf\""
+        }
+      ]
+    }
+  ]
+}
